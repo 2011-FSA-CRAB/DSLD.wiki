@@ -1,5 +1,6 @@
 # Welcome to the DSLD wiki!
 
 ## DSLD (pronounced Diesel)
-## (aka. Don't Skip Leg Day)
 
+>DSLD (Don't Skip Leg Day) is an app that checks weightlifting form through computer vision.
+ 
