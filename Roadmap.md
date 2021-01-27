@@ -18,4 +18,8 @@
 ## Tier 3
 - [ ] Leaderboard (Would need relational database)
 - [ ] Skins/Avatar
+- [ ] Failure Suggestions
+  * If a User keeps failing at a certain rep, suggest they lower reps/weight.
+
+
 
