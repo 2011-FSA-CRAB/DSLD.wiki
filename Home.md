@@ -1,5 +1,5 @@
 # Welcome to the DSLD wiki!
 
-##DSLD (pronounced Diesel)
-##(aka. Don't Skip Leg Day)
+## DSLD (pronounced Diesel)
+## (aka. Don't Skip Leg Day)
 
