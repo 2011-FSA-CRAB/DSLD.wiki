@@ -20,6 +20,7 @@
 - [ ] Skins/Avatar
 - [ ] Failure Suggestions
   * If a User keeps failing at a certain rep, suggest they lower reps/weight.
+- [ ] Full screen view with Skeleton View
 
 
 
