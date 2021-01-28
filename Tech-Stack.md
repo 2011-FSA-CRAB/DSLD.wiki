@@ -1,8 +1,10 @@
+# Stack
+
 * TensorFlow
- * PoseNet Model
+  * PoseNet Model
 * PWA
 * React
 * Redux
-* Firebase
+* Firebase 
 * Parcel/Webpack
 * Styled-Components/CSSinJS
