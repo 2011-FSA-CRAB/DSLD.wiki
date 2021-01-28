@@ -1,2 +1,2 @@
 * DATA TYPE
- * uses a "tensor" as base data type
+- uses a "tensor" as base data type
