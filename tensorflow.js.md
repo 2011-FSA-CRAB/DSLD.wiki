@@ -28,3 +28,13 @@
     - tensor.dispose(): dispose of tensors after creation and meaningful manipulation/use
     - tf.tidy(_callback_): put the creation of tensors and manipulation of said tensors within a callback. tidy will automatically dispose of the components in that callback wrapper
     - tf.memory()._methods_: console.log() to view operating memory statistics
+
+* OPERATIONS
+  - can run math operations on the tensors, paying attention to the size of the tensors e.g.:
+    - let a = tf.tensor[3x5];
+    - let b = tf.tensor[3x5];
+    - let c = a.add(b)
+      - adding matrices of the same dimensions is fine
+  - let c = a.matmul(b)
+      - may not work as matrix multiplication (not in place) will require [3x5][5x3] or [5x3][3x5]
+  - tf.transpose(): transposes a matrix e.g. ==> [3x5] => [5x3]
