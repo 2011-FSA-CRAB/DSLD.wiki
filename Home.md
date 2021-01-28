@@ -4,8 +4,16 @@
 
 | Table of Contents |
 |-------------------|
-| MVP Roadmap |
-| Wireframes |
-| Tech Stack |
+| [Norms](https://github.com/2011-FSA-CRAB/DSLD/wiki/Norms) |
+| [MVP Roadmap](https://github.com/2011-FSA-CRAB/DSLD/wiki/Roadmap) |
+| [Wireframes](https://www.figma.com/file/MUgPDDKDsAPVfaPq8Lummo/DSLD?node-id=0%3A1) |
+| [Tech Stack](https://github.com/2011-FSA-CRAB/DSLD/wiki/Tech-Stack) |
+
+### Team
+- **PM** Horace Zhang
+- Farhad Siraj
+- Greta Dakers
+- James Pan
+- Ricky Rhodes
 
  
