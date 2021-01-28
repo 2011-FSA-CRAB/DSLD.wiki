@@ -1,5 +1,7 @@
 # Pose Event Shape Pseudocode Notes
 
+eg. Get the X-axis of the nose: `noseX = poses[0].pose.keypoints[0].position`
+
 ```
 poses: {
   0: {
