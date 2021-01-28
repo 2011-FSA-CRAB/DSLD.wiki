@@ -5,6 +5,9 @@
 * PWA
 * React
 * Redux
-* Firebase 
+* Firebase
+  * Auth
+  * Firestore
+  * Deployment
 * Parcel/Webpack
 * Styled-Components/CSSinJS
