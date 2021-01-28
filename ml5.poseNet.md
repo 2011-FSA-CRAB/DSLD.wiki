@@ -3,10 +3,10 @@
 ```
 pose = {
   score: 0.98
-  keypoint: {
+  keypoints: {
     0: {
       score: confidence %
-      part: bodypart_name
+      part: body_part_name
       position: {
         x: num
         y: num
