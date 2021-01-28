@@ -9,7 +9,7 @@
 | [Wireframes](https://www.figma.com/file/MUgPDDKDsAPVfaPq8Lummo/DSLD?node-id=0%3A1) |
 | [Tech Stack](https://github.com/2011-FSA-CRAB/DSLD/wiki/Tech-Stack) |
 
-### Team
+## Team
 - **PM** Horace Zhang
 - Farhad Siraj
 - Greta Dakers
