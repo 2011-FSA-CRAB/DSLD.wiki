@@ -1,5 +1,6 @@
 # Pose Event Shape Pseudocode Notes
 
+[Official Documentation](https://learn.ml5js.org/#/reference/posenet)
 eg. Get the X-axis of the nose: `noseX = poses[0].pose.keypoints[0].position.x`
 
 ```
