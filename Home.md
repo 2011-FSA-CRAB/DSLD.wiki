@@ -10,7 +10,7 @@
 | [Tech Stack](https://github.com/2011-FSA-CRAB/DSLD/wiki/Tech-Stack) |
 
 ## Team
-- **PM** Horace Zhang
+- **PM**: Horace Zhang
 - Farhad Siraj
 - Greta Dakers
 - James Pan
