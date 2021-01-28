@@ -11,3 +11,6 @@
 
 
 ## Firebase
+
+- [Firebase Many-to-Many Relationship Schema](https://medium.com/@alfianlosari/firebase-realtime-database-many-to-many-relationship-schema-4155d9647f0f)
+- [Relationships in NoSQL with Firebase](https://www.youtube.com/watch?v=jm66TSlVtcc)
