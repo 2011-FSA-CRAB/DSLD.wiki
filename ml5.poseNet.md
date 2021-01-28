@@ -1,7 +1,7 @@
 # Pose Event Shape Pseudocode Notes
 
 ```
-{
+poses: {
   score: 0.98
   keypoints: {
     0: {
