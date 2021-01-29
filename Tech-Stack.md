@@ -2,7 +2,7 @@
 
 * TensorFlow
   * PoseNet Model
-  * p5 [Docs](https://p5js.org/reference/)
+  * [p5.js](https://p5js.org/reference/)
 * PWA
 * React
 * Redux
