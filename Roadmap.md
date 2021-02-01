@@ -1,11 +1,11 @@
 # MVP
+
 - [x] Form Check (Main Component)
-- [ ] Video (Camera permissions)
+- [x] Video (Camera permissions)
 - [ ] Rep Count
-- [ ] Form Skeleton (Toggleable)
-- [ ] Tutorial
-- [ ] Save Set Video
-- [ ] Shareable
+- [x] Form Skeleton (Toggleable)
+- [ ] Firebase (Auth, Firestore, Deployment)
+
 ## Tier 2
 - [ ] User Profile
 - [ ] Workout History
@@ -13,7 +13,9 @@
 - [ ] Diary
 - [ ] Height
 - [ ] Weight (d3) — Calories burned (H x W x Calories burned per exercise x ??)*
-- [ ] Firebase (Auth, Firestore, Deployment)
+- [ ] Tutorial
+- [ ] Save Set Video
+- [ ] Shareable
 
 ## Tier 3
 - [ ] Leaderboard (Would need relational database)
