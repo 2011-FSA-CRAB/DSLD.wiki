@@ -2,12 +2,15 @@
 
 - [x] Form Check (Main Component)
 - [x] Video (Camera permissions)
-- [ ] Rep Count
 - [x] Form Skeleton (Toggleable)
-- [ ] Firebase (Auth, Firestore, Deployment)
+- [ ] Core Workout UI
+- [ ] Firebase (Deployment)
+- [ ] Rep Feedback
+- [ ] Rep Count
 
 ## Tier 2
 - [ ] User Profile
+- [ ] Firebase Firestore
 - [ ] Workout History
 - [ ] Stat Tracker
 - [ ] Diary
@@ -16,6 +19,7 @@
 - [ ] Tutorial
 - [ ] Save Set Video
 - [ ] Shareable
+- [ ] Firebase Auth
 
 ## Tier 3
 - [ ] Leaderboard (Would need relational database)
