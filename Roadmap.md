@@ -1,5 +1,5 @@
 # MVP
-- [ ] Form Check (Main Component)
+- [x] Form Check (Main Component)
 - [ ] Video (Camera permissions)
 - [ ] Rep Count
 - [ ] Form Skeleton (Toggleable)
