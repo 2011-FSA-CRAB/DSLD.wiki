@@ -17,4 +17,8 @@
 - James Pan
 - Ricky Rhodes
 
+## Standards
+### Commit Messages
+- [Semantic](http://karma-runner.github.io/4.0/dev/git-commit-msg.html)
+- eg. `fix(FE): reduce input resolution for PoseNet, remove unused packages`
  
