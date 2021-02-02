@@ -1,12 +1,20 @@
 # MVP
 
+As a user, I want to receive feedback about my workout form in realtime.
 - [x] Form Check (Main Component)
 - [x] Video (Camera permissions)
-- [x] Form Skeleton (Toggleable)
-- [ ] Core Workout UI
-- [ ] Firebase (Deployment)
 - [ ] Rep Feedback
 - [ ] Rep Count
+
+As a user, I want to be able to toggle the form skeleton overlay.
+- [x] Form Skeleton (Toggleable)
+
+As a user, I want a simple and pleasurable UI/UX experience so I can focus on my workout.
+- [ ] Core Workout UI
+
+As a developer, I want to have my app deployed for user acecssibility.
+- [ ] Firebase (Deployment)
+
 
 ## Tier 2
 
@@ -21,7 +29,7 @@ As a user, I want to be able to view my user profile.
 As a developer, I want user data to persist in the database.
 - [ ] Firebase Firestore
 
-As a user, I want to 
+As a user, I want to have upgraded features
 - [ ] Tutorial
 - [ ] Save Set Video
 - [ ] Shareable
