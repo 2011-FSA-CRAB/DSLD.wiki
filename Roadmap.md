@@ -4,16 +4,17 @@ As a user, I want to receive feedback about my workout form in realtime.
 - [x] Form Check (Main Component)
 - [x] Video (Camera permissions)
 - [ ] Rep Feedback
-- [ ] Rep Count
+- [x] Rep Count
 
 As a user, I want to be able to toggle the form skeleton overlay.
-- [x] Form Skeleton (Toggleable)
+- [x] Form Skeleton
+  - [ ] Toggleable
 
 As a user, I want a simple and pleasurable UI/UX experience so I can focus on my workout.
 - [ ] Core Workout UI
 
 As a developer, I want to have my app deployed for user acecssibility.
-- [ ] Firebase (Deployment)
+- [x] Firebase (Deployment)
 
 
 ## Tier 2
