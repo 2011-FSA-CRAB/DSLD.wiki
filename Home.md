@@ -17,6 +17,9 @@
 - James Pan
 - Ricky Rhodes
 
+## Deployed App
+- [DSLD](https://dsld-6914b.web.app/)
+
 ## Standards
 ### Commit Messages
 - [Semantic](http://karma-runner.github.io/4.0/dev/git-commit-msg.html)
