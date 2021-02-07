@@ -2,8 +2,7 @@
 
 * TensorFlow
   * [PoseNet Model](https://github.com/tensorflow/tfjs-models/tree/master/posenet)
-  * [p5.js](https://p5js.org/reference/)
-  * [ml5.js](https://learn.ml5js.org/#/reference/index) 
+  * [Teachable Machine](https://teachablemachine.withgoogle.com/)
 * PWA
 * [React](https://reactjs.org/)
 * [Redux](https://redux.js.org/api/api-reference)
