@@ -3,7 +3,7 @@
 As a user, I want to receive feedback about my workout form in realtime.
 - [x] Form Check (Main Component)
 - [x] Video (Camera permissions)
-- [ ] Rep Feedback
+- [x] Rep Feedback
 - [x] Rep Count
 
 As a user, I want to be able to toggle the form skeleton overlay.
